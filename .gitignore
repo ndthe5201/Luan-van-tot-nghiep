@@ -8,6 +8,7 @@ mysql
 /storage/*.key
 /vendor
 .env.backup
+.env
 .env.production
 .phpunit.result.cache
 Homestead.json
